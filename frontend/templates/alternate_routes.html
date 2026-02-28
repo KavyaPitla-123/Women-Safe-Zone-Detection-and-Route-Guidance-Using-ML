@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Alternate Safe Routes</title>
+
+    <!-- Global CSS -->
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="container alternate-routes-container">
+
+    <h1>Alternate Safe & Unsafe Routes</h1>
+
+    {% if error %}
+        <p class="error">{{ error }}</p>
+    {% endif %}
+
+    <form method="POST" class="alternate-routes-form">
+
+        <label for="start">Start Location:</label>
+        <input type="text" name="start" id="start" required>
+
+        <label for="end">End Location:</label>
+        <input type="text" name="end" id="end" required>
+
+        <button type="submit" class="btn">
+            Show Alternate Routes
+        </button>
+
+    </form>
+
+    {% if map_file %}
+        <div class="alternate-map">
+            <iframe 
+                src="/{{ map_file }}" 
+                width="100%" 
+                height="600px"
+                style="border:none;">
+            </iframe>
+        </div>
+    {% endif %}
+
+    <!-- Back to Dashboard (Arrow Style like Shortest Safe Path) -->
+    <div class="back-link">
+        <a href="/dashboard" class="route-back">
+        ← Back to Dashboard
+    </a>
+    </div>
+
+</div>
+
+</body>
+</html>

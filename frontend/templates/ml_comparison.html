@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ML Model Comparison</title>
+
+    <!-- ✅ CORRECT CSS PATH -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="ml-page-container">
+    <div class="ml-card">
+
+        <h1 class="ml-title">📊 ML Model Accuracy Comparison</h1>
+        <p class="ml-description">
+            Accuracy comparison across Machine Learning models
+        </p>
+
+        <div class="ml-chart-container">
+            <canvas id="accuracyChart"></canvas>
+        </div>
+
+        <a href="/dashboard" class="ml-btn">⬅ Back to Dashboard</a>
+
+    </div>
+</div>
+
+<script>
+const ctx = document.getElementById('accuracyChart').getContext('2d');
+
+const labels = {{ accuracies.keys() | list | tojson }};
+const values = {{ accuracies.values() | list | tojson }};
+
+const gradient = ctx.createLinearGradient(0, 0, 0, 600);
+gradient.addColorStop(0, '#6a5acd');
+gradient.addColorStop(1, '#2ec4b6');
+
+new Chart(ctx, {
+    type: 'bar',
+    data: {
+        labels: labels,
+        datasets: [{
+            data: values,
+            backgroundColor: gradient,
+            borderRadius: 14,
+            barThickness: 55
+        }]
+    },
+    options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+            legend: { display: false },
+            tooltip: {
+                callbacks: {
+                    label: ctx => (ctx.raw * 100).toFixed(2) + '%'
+                }
+            }
+        },
+        scales: {
+            y: {
+                beginAtZero: true,
+                max: 1,
+                ticks: {
+                    callback: v => (v * 100) + '%',
+                    font: { size: 14 }
+                }
+            },
+            x: {
+                ticks: {
+                    font: { size: 14 }
+                },
+                grid: { display: false }
+            }
+        }
+    }
+});
+</script>
+
+</body>
+</html>

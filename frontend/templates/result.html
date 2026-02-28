@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Training Result</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container result-card">
+        <h1>{{ message }}</h1>
+
+        <div class="accuracy-box">
+            <p>Model Accuracy</p>
+            {% if accuracy is not none %}
+                <span>{{ accuracy }}</span>
+            {% else %}
+                <span>Not Available</span>
+            {% endif %}
+        </div>
+
+        <a href="/dashboard" class="btn back-btn">⬅ Go Back to Dashboard</a>
+    </div>
+</body>
+</html>

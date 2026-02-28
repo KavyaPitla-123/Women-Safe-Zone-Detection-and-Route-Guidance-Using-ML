@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Safe Routes</title>
+</head>
+<body>
+
+<h2>Find Possible Safe Routes</h2>
+
+<form method="POST">
+    <label>Start Location:</label>
+    <input type="text" name="start" required>
+
+    <label>Destination:</label>
+    <input type="text" name="end" required>
+
+    <button type="submit">Show Safe Routes</button>
+</form>
+
+{% if error %}
+<p style="color:red">{{ error }}</p>
+{% endif %}
+
+{% if map_file %}
+<iframe src="{{ url_for('static', filename=map_file.replace('static/','')) }}"
+        width="100%" height="600"></iframe>
+{% endif %}
+
+</body>
+</html>

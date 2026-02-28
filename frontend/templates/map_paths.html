@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Shortest & Safest Route</title>
+
+    <!-- Leaflet -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <!-- Global CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="route-container">
+
+    <h2>🛣️ Shortest & Safest Route</h2>
+
+    <form method="POST" action="/map_paths" class="route-form">
+
+        <div class="route-group">
+            <label for="start">Start Location</label>
+            <input type="text" name="start" id="start" required>
+        </div>
+
+        <div class="route-group">
+            <label for="end">End Location</label>
+            <input type="text" name="end" id="end" required>
+        </div>
+
+        <button type="submit" class="route-btn">
+            Show Route
+        </button>
+
+    </form>
+
+    {% if error %}
+        <div class="route-error">{{ error }}</div>
+    {% endif %}
+
+    {% if map_file %}
+        <div class="route-map">
+            <iframe src="{{ map_file }}"></iframe>
+        </div>
+    {% endif %}
+
+    <!-- ✅ UPDATED LINK -->
+    <a href="/dashboard" class="route-back">
+        ← Back to Dashboard
+    </a>
+
+</div>
+
+</body>
+</html>

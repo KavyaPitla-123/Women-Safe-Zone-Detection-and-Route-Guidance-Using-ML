@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d9781c464ddd36a539ac7dc94ed18c6f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/npm/leaflet-ant-path@1.1.2/dist/leaflet-ant-path.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_d9781c464ddd36a539ac7dc94ed18c6f" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_d9781c464ddd36a539ac7dc94ed18c6f = L.map(
+                "map_d9781c464ddd36a539ac7dc94ed18c6f",
+                {
+                    center: [17.5063, 78.537],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_cf4c13a52a72c07d0541bee52ac7d4db = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_cf4c13a52a72c07d0541bee52ac7d4db.addTo(map_d9781c464ddd36a539ac7dc94ed18c6f);
+        
+    
+            ant_path_d1fab6aa126575714a8f6a664283d76b = L.polyline.antPath(
+              [[17.5063, 78.537], [17.4799, 78.5633], [17.4221, 78.5452], [17.4058, 78.5631]],
+              {
+  "stroke": true,
+  "color": "red",
+  "weight": 5,
+  "opacity": 0.5,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "red",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 500,
+  "pulseColor": "#FFFFFF",
+}
+        ).addTo(map_d9781c464ddd36a539ac7dc94ed18c6f);
+        
+    
+            var marker_5d78b83cd879f707d2f3b36274f36c42 = L.marker(
+                [17.5063, 78.537],
+                {
+}
+            ).addTo(map_d9781c464ddd36a539ac7dc94ed18c6f);
+        
+    
+            var icon_fab202efd108c2ba9a8744fb55608bed = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e5749922b8beee9ab82eacd31a301a5f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2fe6eb61820543435d6cc86266f27576 = $(`<div id="html_2fe6eb61820543435d6cc86266f27576" style="width: 100.0%; height: 100.0%;">🟢 Start: Alwal</div>`)[0];
+                popup_e5749922b8beee9ab82eacd31a301a5f.setContent(html_2fe6eb61820543435d6cc86266f27576);
+            
+        
+
+        marker_5d78b83cd879f707d2f3b36274f36c42.bindPopup(popup_e5749922b8beee9ab82eacd31a301a5f)
+        ;
+
+        
+    
+    
+                marker_5d78b83cd879f707d2f3b36274f36c42.setIcon(icon_fab202efd108c2ba9a8744fb55608bed);
+            
+    
+            var marker_34f88bff85ba4f39f055abd83ea5f59c = L.marker(
+                [17.4058, 78.5631],
+                {
+}
+            ).addTo(map_d9781c464ddd36a539ac7dc94ed18c6f);
+        
+    
+            var icon_9b024311ba5fefc38d6dcb53d1a41cb7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_39bb5b655e6a33991dcf305d2a6e04e0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d3986813a940488a7b67ba929d40d7d2 = $(`<div id="html_d3986813a940488a7b67ba929d40d7d2" style="width: 100.0%; height: 100.0%;">🔴 End: Uppal</div>`)[0];
+                popup_39bb5b655e6a33991dcf305d2a6e04e0.setContent(html_d3986813a940488a7b67ba929d40d7d2);
+            
+        
+
+        marker_34f88bff85ba4f39f055abd83ea5f59c.bindPopup(popup_39bb5b655e6a33991dcf305d2a6e04e0)
+        ;
+
+        
+    
+    
+                marker_34f88bff85ba4f39f055abd83ea5f59c.setIcon(icon_9b024311ba5fefc38d6dcb53d1a41cb7);
+            
+</script>
+</html>

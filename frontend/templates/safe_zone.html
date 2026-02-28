@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Safe Zone Checker</title>
+
+    <!-- ✅ LINK COMMON CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🛡️ Check Safe Zone</h1>
+
+    <form method="POST">
+
+        <div class="safezone-form">
+
+            <div class="input-group">
+                <label><strong>Locality</strong></label>
+                <input 
+                    type="text" 
+                    name="locality" 
+                    required
+                    placeholder="Enter your locality"
+                >
+            </div>
+
+            <div class="input-group">
+                <label><strong>Time</strong></label>
+                <select name="time" required>
+                    <option value="Morning">Morning</option>
+                    <option value="Afternoon">Afternoon</option>
+                    <option value="Evening">Evening</option>
+                    <option value="Night">Night</option>
+                </select>
+            </div>
+
+        </div>
+
+        <!-- BUTTON GROUP -->
+        <div class="button-group">
+            <button type="submit" class="btn">
+                Check Safety
+            </button>
+
+            <a href="/dashboard" class="btn back-btn">
+                ⬅ Back to Dashboard
+            </a>
+        </div>
+
+    </form>
+
+    {% if result %}
+        <div class="accuracy-box">
+            <p>Safety Status</p>
+            <span>{{ result }}</span>
+        </div>
+    {% endif %}
+
+    {% if map_path %}
+        <iframe 
+            src="/{{ map_path }}" 
+            width="100%" 
+            height="420" 
+            style="border-radius:16px; border:none; margin-bottom:30px;"
+        ></iframe>
+    {% endif %}
+
+</div>
+
+</body>
+</html>

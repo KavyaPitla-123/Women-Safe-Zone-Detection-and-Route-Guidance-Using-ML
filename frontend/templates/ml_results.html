@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ML Model Results</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container result-card">
+        <h1>Algorithm Accuracies</h1>
+
+        <div class="results-table">
+            {% for model, acc in accuracies.items() %}
+                <div class="result-row">
+                    <span class="model-name">{{ model }}</span>
+                    <span class="model-acc">{{ acc }}</span>
+                </div>
+            {% endfor %}
+        </div>
+
+        <a href="/dashboard" class="btn back-btn">⬅ Go Back to Dashboard</a>
+    </div>
+</body>
+</html>

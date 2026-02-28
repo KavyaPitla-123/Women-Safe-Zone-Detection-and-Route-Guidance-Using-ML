@@ -1,0 +1,201 @@
+locality,zone,time,people.frequency,is.police_station,is.bar,tier,residence.level,lighting,flyovers,labour area,transport,safety_index,Historical Crime Data ,CCTV,Latitude,Longitude,class
+Himayathnagar,Khairatabad,Morning,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.4006,78.4869,Safe
+Himayathnagar,Khairatabad,Afternoon,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.4006,78.4869,Safe
+Himayathnagar,Khairatabad,Evening,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.4006,78.4869,Safe
+Himayathnagar,Kairathabad,Night,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4006,78.4869,Safe
+KPHB Colony,Kukatpally,Morning,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4931,78.3995,Safe
+KPHB Colony,Kukatpally,Afternoon,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4931,78.3995,Safe
+KPHB Colony,Kukatpally,Evening,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4931,78.3995,Unsafe
+KPHB Colony,Kukatpally,Night,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4931,78.3995,Unsafe
+Tarnaka,Secundrabad,Morning,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4221,78.5452,Safe
+Tarnaka,Secundrabad,Afternoon,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4221,78.5452,Safe
+Tarnaka,Secundrabad,Evening,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4221,78.5452,Unsafe
+Tarnaka,Secundrabad,Night,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4221,78.5452,Unsafe
+Madhapur,Serilingampally,Morning,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4434,78.3762,Safe
+Madhapur,Serilingampally,Afternoon,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4434,78.3762,Safe
+Madhapur,Serilingampally,Evening,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4434,78.3762,Unsafe
+Madhapur,Serilingampally,Night,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4434,78.3762,Unsafe
+Moosarambagh,Charminar,Morning,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3783,78.5132,Safe
+Moosarambagh,Charminar,Afternoon,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3783,78.5132,Safe
+Moosarambagh,Charminar,Evening,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3783,78.5132,Safe
+Moosarambagh,Charminar,Night,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3783,78.5132,Unsafe
+Uppal,LB Nagar,Morning,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.4058,78.5631,Safe
+Uppal,LB Nagar,Afternoon,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.4058,78.5631,Safe
+Uppal,LB Nagar,Evening,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.4058,78.5631,Safe
+Uppal,LB Nagar,Night,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.4058,78.5631,Safe
+Kachiguda,Khairatabad,Morning,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3945,78.498,Safe
+Kachiguda,Khairatabad,Afternoon,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3945,78.498,Safe
+Kachiguda,Khairatabad,Evening,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3945,78.498,Unsafe
+Kachiguda,Khairatabad,Night,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3945,78.498,Unsafe
+Moosapet,Kukatpally,Morning,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4693,78.4281,Safe
+Moosapet,Kukatpally,Afternoon,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4693,78.4281,Safe
+Moosapet,Kukatpally,Evening,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4693,78.4281,Safe
+Moosapet,Kukatpally,Night,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4693,78.4281,Unsafe
+Miyapur,Serilingampally,Morning,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4936,78.3999,Unsafe
+Miyapur,Serilingampally,Afternoon,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4936,78.3999,Safe
+Miyapur,Serilingampally,Evening,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4936,78.3999,Unsafe
+Miyapur,Serilingampally,Night,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4936,78.3999,Unsafe
+Athapur,Charminar,Morning,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3613,78.42,Safe
+Athapur,Charminar,Afternoon,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3613,78.42,Safe
+Athapur,Charminar,Evening,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3613,78.42,Safe
+Athapur,Charminar,Night,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3613,78.42,Unsafe
+Hayathnagar,LB Nagar,Morning,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.307,78.5973,Safe
+Hayathnagar,LB Nagar,Afternoon,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.307,78.5973,Safe
+Hayathnagar,LB Nagar,Evening,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.307,78.5973,Safe
+Hayathnagar,LB Nagar,Night,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.307,78.5973,Safe
+Begumpet,Secundrabad,Morning,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4439,78.4679,Unsafe
+Begumpet,Secundrabad,Afternoon,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4439,78.4679,Safe
+Begumpet,Secundrabad,Evening,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4439,78.4679,Unsafe
+Begumpet,Secundrabad,Night,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4439,78.4679,Unsafe
+Begum Bazar,Charminar,Morning,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3833,78.4665,Safe
+Begum Bazar,Charminar,Afternoon,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3833,78.4665,Safe
+Begum Bazar,Charminar,Evening,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3833,78.4665,Safe
+Begum Bazar,Charminar,Night,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3833,78.4665,Safe
+Mansoorabad,LB Nagar,Morning,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.325,78.5179,Safe
+Mansoorabad,LB Nagar,Afternoon,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.325,78.5179,Safe
+Mansoorabad,LB Nagar,Evening,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.325,78.5179,Safe
+Mansoorabad,LB Nagar,Night,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.325,78.5179,Safe
+Hafeezpet,Serilingampally,Morning,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,78.5179,78.3317,Safe
+Hafeezpet,Serilingampally,Afternoon,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,78.5179,78.3317,Safe
+Hafeezpet,Serilingampally,Evening,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,78.5179,78.3317,Safe
+Hafeezpet,Serilingampally,Night,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,78.5179,78.3317,Unsafe
+Jeedimetla,Kukatpally,Morning,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4979,78.4552,Safe
+Jeedimetla,Kukatpally,Afternoon,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4979,78.4552,Safe
+Jeedimetla,Kukatpally,Evening,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4979,78.4552,Safe
+Jeedimetla,Kukatpally,Night,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4979,78.4552,Unsafe
+Chanderghat,Charminar,Morning,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.385,78.5199,Safe
+Chanderghat,Charminar,Afternoon,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.385,78.5199,Safe
+Chanderghat,Charminar,Evening,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.385,78.5199,Safe
+Chanderghat,Charminar,Night,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.385,78.5199,Safe
+Sainikpuri,Secundrabad,Morning,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4981,78.5245,Unsafe
+Sainikpuri,Secundrabad,Afternoon,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4981,78.5245,Safe
+Sainikpuri,Secundrabad,Evening,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4981,78.5245,Safe
+Sainikpuri,Secundrabad,Night,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4981,78.5245,Unsafe
+Karmanghat,LB Nagar,Morning,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.3252,78.5514,Safe
+Karmanghat,LB Nagar,Afternoon,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.3252,78.5514,Unsafe
+Karmanghat,LB Nagar,Evening,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.3252,78.5514,Safe
+Karmanghat,LB Nagar,Night,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.3252,78.5514,Safe
+BHEL,Serilingampally,Morning,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.5075,78.264,Unsafe
+BHEL,Serilingampally,Afternoon,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.5075,78.264,Safe
+BHEL,Serilingampally,Evening,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.5075,78.264,Safe
+BHEL,Serilingampally,Night,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.5075,78.264,Unsafe
+Sulthan Bazar,Charminar,Morning,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3898,78.4925,Unsafe
+Sulthan Bazar,Charminar,Afternoon,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3898,78.4925,Safe
+Sulthan Bazar,Charminar,Evening,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3898,78.4925,Unsafe
+Sulthan Bazar,Charminar,Night,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3898,78.4925,Unsafe
+Nizampet,Kukatpally,Morning,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.5322,78.3591,Safe
+Nizampet,Kukatpally,Afternoon,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.5322,78.3591,Safe
+Nizampet,Kukatpally,Evening,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.5322,78.3591,Safe
+Nizampet,Kukatpally,Night,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.5322,78.3591,Safe
+Moulali,Secundrabad,Morning,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4294,78.5225,Safe
+Moulali,Secundrabad,Afternoon,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4294,78.5225,Safe
+Moulali,Secundrabad,Evening,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4294,78.5225,Safe
+Moulali,Secundrabad,Night,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4294,78.5225,Unsafe
+Hasthinapuram,LB Nagar,Morning,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.3205,78.5327,Unsafe
+Hasthinapuram,LB Nagar,Afternoon,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.3205,78.5327,Safe
+Hasthinapuram,LB Nagar,Evening,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.3205,78.5327,Unsafe
+Hasthinapuram,LB Nagar,Night,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.3205,78.5327,Unsafe
+High Court Area,Charminar,Morning,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3697,78.4804,Safe
+High Court Area,Charminar,Afternoon,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3697,78.4804,Safe
+High Court Area,Charminar,Evening,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3697,78.4804,Safe
+High Court Area,Charminar,Night,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3697,78.4804,Unsafe
+Beeramguda,Serilingampally,Morning,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.5449,78.2648,Safe
+Beeramguda,Serilingampally,Afternoon,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.5449,78.2648,Safe
+Beeramguda,Serilingampally,Evening,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.5449,78.2648,Safe
+Beeramguda,Serilingampally,Night,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.5449,78.2648,Unsafe
+AS Rao Nagar,Secundrabad,Morning,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4799,78.5633,Safe
+AS Rao Nagar,Secundrabad,Afternoon,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4799,78.5633,Safe
+AS Rao Nagar,Secundrabad,Evening,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4799,78.5633,Safe
+AS Rao Nagar,Secundrabad,Night,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4799,78.5633,Safe
+Abids,Kairathabad,Morning,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.392,78.4865,Safe
+Abids,Kairathabad,Afternoon,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.392,78.4865,Safe
+Abids,Kairathabad,Evening,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.392,78.4865,Safe
+Abids,Kairathabad,Night,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.392,78.4865,Safe
+Koti,Kairathabad,Morning,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.3936,78.4867,Safe
+Koti,Kairathabad,Afternoon,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.3936,78.4867,Safe
+Koti,Kairathabad,Evening,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.3936,78.4867,Safe
+Koti,Kairathabad,Night,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.3936,78.4867,Safe
+Vanasthalipuram,LB Nagar,Morning,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.3437,78.5431,Safe
+Vanasthalipuram,LB Nagar,Afternoon,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.3437,78.5431,Safe
+Vanasthalipuram,LB Nagar,Evening,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.3437,78.5431,Safe
+Vanasthalipuram,LB Nagar,Night,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.3437,78.5431,Safe
+Kondapur,Serilingampally,Morning,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4582,78.3561,Safe
+Kondapur,Serilingampally,Afternoon,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4582,78.3561,Safe
+Kondapur,Serilingampally,Evening,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4582,78.3561,Safe
+Kondapur,Serilingampally,Night,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4582,78.3561,Safe
+Malakpet,Charminar,Morning,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3686,78.5007,Safe
+Malakpet,Charminar,Afternoon,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3686,78.5007,Safe
+Malakpet,Charminar,Evening,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3686,78.5007,Safe
+Malakpet,Charminar,Night,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3686,78.5007,Safe
+Bachupally,Kukatpally,Morning,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.5399,78.3569,Safe
+Bachupally,Kukatpally,Afternoon,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.5399,78.3569,Safe
+Bachupally,Kukatpally,Evening,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.5399,78.3569,Safe
+Bachupally,Kukatpally,Night,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.5399,78.3569,Safe
+Abdullapurmet,LB Nagar,Morning,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.3686,78.5007,Safe
+Abdullapurmet,LB Nagar,Afternoon,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.3686,78.5007,Safe
+Abdullapurmet,LB Nagar,Evening,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.3686,78.5007,Safe
+Abdullapurmet,LB Nagar,Night,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.3686,78.5007,Safe
+Goshamahal,Khairatabad,Morning,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.5399,78.3569,Safe
+Goshamahal,Khairatabad,Afternoon,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.5399,78.3569,Safe
+Goshamahal,Khairatabad,Evening,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.5399,78.3569,Safe
+Goshamahal,Khairatabad,Night,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.5399,78.3569,Safe
+Patancheru,Serilingampally,Morning,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.3845,78.4734,Safe
+Patancheru,Serilingampally,Afternoon,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.3845,78.4734,Safe
+Patancheru,Serilingampally,Evening,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.3845,78.4734,Safe
+Patancheru,Serilingampally,Night,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.3845,78.4734,Safe
+Chanda Nagar,Serilingampally,Morning,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.5102,78.2641,Safe
+Chanda Nagar,Serilingampally,Afternoon,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.5102,78.2641,Safe
+Chanda Nagar,Serilingampally,Evening,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.5102,78.2641,Safe
+Chanda Nagar,Serilingampally,Night,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.5102,78.2641,Safe
+Mehidipatnam,Khairatabad,Morning,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.4804,78.3216,Safe
+Mehidipatnam,Khairatabad,Afternoon,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.4804,78.3216,Safe
+Mehidipatnam,Khairatabad,Evening,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.4804,78.3216,Safe
+Mehidipatnam,Khairatabad,Night,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.4804,78.3216,Safe
+Yakutpura,Charminar,Morning,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3954,78.4481,Safe
+Yakutpura,Charminar,Afternoon,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3954,78.4481,Safe
+Yakutpura,Charminar,Evening,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3954,78.4481,Safe
+Yakutpura,Charminar,Night,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3954,78.4481,Safe
+Habsiguda,LB Nagar,Morning,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.3715,78.4989,NA
+Habsiguda,LB Nagar,Afternoon,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.3715,78.4989,NA
+Habsiguda,LB Nagar,Evening,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.3715,78.4989,NA
+Habsiguda,LB Nagar,Night,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.3715,78.4989,NA
+Ramanthapur,LB Nagar,Morning,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.4071,78.5881,NA
+Ramanthapur,LB Nagar,Afternoon,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.4071,78.5881,NA
+Ramanthapur,LB Nagar,Evening,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.4071,78.5881,NA
+Ramanthapur,LB Nagar,Night,Medium,Yes,No,Tier-2,High,Moderate,Yes,No,Good,Safe,Very Low,Low,17.4071,78.5881,NA
+Banjara Hills,Khairatabad,Morning,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3982,78.5283,Safe
+Banjara Hills,Khairatabad,Afternoon,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3982,78.5283,NA
+Banjara Hills,Khairatabad,Evening,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3982,78.5283,NA
+Banjara Hills,Khairatabad,Night,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.3982,78.5283,NA
+Jubliee Hills,Khairatabad,Morning,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.4203,78.4167,NA
+Jubliee Hills,Khairatabad,Afternoon,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.4203,78.4167,Unsafe
+Jubliee Hills,Khairatabad,Evening,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.4203,78.4167,NA
+Jubliee Hills,Khairatabad,Night,Very High,Yes,Yes,Tier-1,Medium,Good,Yes,No,Excellent,Moderate,Moderate,High,17.4203,78.4167,NA
+Nanakramguda,Serilingampally,Morning,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4274,78.3996,Safe
+Nanakramguda,Serilingampally,Afternoon,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4274,78.3996,Safe
+Nanakramguda,Serilingampally,Evening,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4274,78.3996,Safe
+Nanakramguda,Serilingampally,Night,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4274,78.3996,Safe
+Financial District,Serilingampally,Morning,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.403,78.3528,Safe
+Financial District,Serilingampally,Afternoon,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.403,78.3528,Safe
+Financial District,Serilingampally,Evening,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.403,78.3528,Safe
+Financial District,Serilingampally,Night,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.403,78.3528,Safe
+Manikonda,Serilingampally,Morning,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.421,78.3376,Safe
+Manikonda,Serilingampally,Afternoon,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.421,78.3376,Safe
+Manikonda,Serilingampally,Evening,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.421,78.3376,Safe
+Manikonda,Serilingampally,Night,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.421,78.3376,Safe
+Quthbullapur,Serilingampally,Morning,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4063,78.3966,Safe
+Quthbullapur,Serilingampally,Afternoon,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4063,78.3966,Safe
+Quthbullapur,Serilingampally,Evening,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4063,78.3966,Safe
+Quthbullapur,Serilingampally,Night,High,Yes,Yes,Tier-1,Medium,Excellent,Yes,No,Excellent,Moderate,Moderate,High,17.4063,78.3966,Safe
+Marredpally,Secundrabad,Morning,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.5182,78.4582,Safe
+Marredpally,Secundrabad,Afternoon,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.5182,78.4582,Safe
+Marredpally,Secundrabad,Evening,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.5182,78.4582,Safe
+Marredpally,Secundrabad,Night,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.5182,78.4582,Safe
+Paradise Circle,Secundrabad,Morning,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4395,78.4952,Safe
+Paradise Circle,Secundrabad,Afternoon,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4395,78.4952,Safe
+Paradise Circle,Secundrabad,Evening,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4395,78.4952,Safe
+Paradise Circle,Secundrabad,Night,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.4395,78.4952,Safe
+Alwal,Secundrabad,Morning,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.5063,78.537,Safe
+Alwal,Secundrabad,Afternoon,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.5063,78.537,Safe
+Alwal,Secundrabad,Evening,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.5063,78.537,Safe
+Alwal,Secundrabad,Night,Medium,Yes,No,Tier-2,Medium,Moderate,No,No,Good,Safe,Very Low,Low,17.5063,78.537,Safe
